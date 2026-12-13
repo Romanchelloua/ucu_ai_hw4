@@ -1,0 +1,10 @@
+data/
+*.csv
+*.pdf
+mamaylm-math-lora-v2/
+03_test_inference_and_submission.ipynb
+checkpoints/
+outputs/
+.venv/
+__pycache__/
+.DS_Store
